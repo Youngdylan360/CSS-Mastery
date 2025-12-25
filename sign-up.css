@@ -1,0 +1,168 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-hero-section {
+    display: flex;
+    width: 115rem;
+    height: 70rem;
+    gap: 24rem;
+    border-radius: 2rem;
+    box-shadow: 0px 60px 100px #a1a1a1;
+    text-align: center;
+}
+
+.img-hero {
+    border-top-left-radius: 2rem;
+    border-bottom-left-radius: 2rem;
+}
+
+.hero-padding {
+    padding-top: 8rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.6rem;
+}
+
+.label-1 {
+    position: relative;
+    padding-top: 4rem;
+}
+
+.label-txt-1 {
+    position: absolute;
+    top: 4.3rem;
+    left: 1.1rem;
+    font-size: 1.35rem;
+}
+
+.input-field-1 {
+    height: 4.4rem;
+    width: 36rem;
+    padding-left: 0.8rem;
+    padding-top: 2rem;
+    border: 0;
+    outline: 0;
+    background: 
+    linear-gradient(90deg, #a1a1a1) left bottom/98% 2px no-repeat;
+}
+
+.label-1 {
+    position: relative;
+}
+
+/* .label-1::after {
+    position: absolute;
+    background-color: #2a8e9e;
+    width: 1rem;
+    height: 1rem;
+    display: inline;
+} */
+
+
+/* ----------------btn----------- */
+
+.input-field-1:focus {
+    outline: none;
+    border-color: #0eb3cc;
+    border: 2px, solid,  #0eb3cc;
+    border-radius: 1rem;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #0eb3cc;
+    border-radius: 1rem;
+    border: 2px, solid,  #0eb3cc;
+}
+
+
+
+.input-field {
+    height: 4.4rem;
+    width: 36rem;
+    padding-left: 0.8rem;
+    padding-top: 2rem;
+    border: none;
+    background: 
+    linear-gradient(90deg, #a1a1a1) left bottom/98% 2px no-repeat;
+}
+
+.label {
+    position: relative;
+}
+
+.label-txt {
+    position: absolute;
+    left: 1.1rem;
+    top: 0.4rem;
+    font-size: 1.35rem;
+}
+
+.submit-btn {
+    margin-top: 2rem;
+    background-color: #2a8e9e;
+    color: aliceblue;
+    width: 36rem;
+    height: 4rem;
+    padding: 1rem 0rem;
+    border-radius: 8rem;
+}
+
+.txt {
+    padding: 2.5rem 0rem;
+}
+
+.google-div {
+    display: flex;
+    gap: 7.8rem;
+    padding-left: 1rem;
+    padding-bottom: 2rem;
+    width: 36rem;
+    height: 4rem;
+}
+
+.google-logo {
+    width: 2rem;
+}
+
+.redirect {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36rem;
+    height: 4rem;
+}
+
+h3 {
+    font-size: 3.6rem;
+}
+
+h4 {
+    font-size: 1.8rem;
+}
+
+h5 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1.5rem;
+}

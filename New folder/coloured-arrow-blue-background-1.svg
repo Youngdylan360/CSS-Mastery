@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 56" width="93" height="56">
+	<title>download</title>
+	<defs>
+		<image  width="95" height="57" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF8AAAA5CAMAAABnPweAAAAAAXNSR0IB2cksfwAAALpQTFRFDzxMuM3S6fP05O/x4Ozu3Ojr2OXo1OLlz9/izNzgmaOmwNPXspCSjJebn7a9jKqzkq63mbS8w4KGkqiun7nAyHh9jKOppr7F1mJlma+0rcTK4E9RnLG321lcn7S63VVYn7S5yNnd2EtPo7e9uMzRjkNNprq/kqqyFD1Nqr3CrcDFscPI3OjqtcbLhZ6luMnNtcfMvMzQwNDTw9PWb4aNyNfazNrdz93gjJOWanuChI+Sy3F01OHjfoWH1Mvs0wAAAUpJREFUeJzt11lLAzEQB/BJ6ZtHFaVSbUWpVLyv2lrRj1/xvo+Koni0VCqK1uNNNElFabO7Yv4DCpmHYYcsv10mMNkVxBvC+c7n9oXhLlGLF3u/6dVn8c3eD/ktAvxmvx4AfGO0PPP6rU+sfqRKnH7b4+cVi9/+oB4i7nn8zjuZOyrRWxa/qyJztEyxGw6/uyxzrEgULzH4ehj1XH2k3mu8r4dR4kLmvku436/hM1Ukz9H+gIKTJ7pKnYL9QQWnCrVy6BjrhxX2JQ4XoL4+B76BI0dIf/SwjqexA6A/vl/P08Qezp/cbeCRfkPvZUztoHwjT9PbIF8OMgM1s4Xx05tGnmY3gN8/BiizjvA9ecquAXxvnuZW7f3ciidPNL+cy9v5cgsDX/L3vk9zEP7CkiUf4Ids+R/4VnyAv5i35P/G/53zne985/9D/x07HGc6Bp9jqQAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="-1" y="0"/>
+</svg>
